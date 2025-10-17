@@ -1,10 +1,10 @@
 export const CONTRACT_CONFIG = {
-  CHAIN_ID: 11155111,
-  CONTRACT_ADDRESS: '0xEAECd1A3d9100333557b5CD62c4c825004445b00',
+  CHAIN_ID: import.meta.env.VITE_CHAIN_ID || 11155111,
+  CONTRACT_ADDRESS: import.meta.env.VITE_CONTRACT_ADDRESS || '0xEAECd1A3d9100333557b5CD62c4c825004445b00',
   NETWORK: {
     name: 'Sepolia',
-    rpcUrl: 'https://ethereum-sepolia-rpc.publicnode.com',
-    explorer: 'https://sepolia.etherscan.io',
+    rpcUrl: import.meta.env.VITE_RPC_URL || 'https://ethereum-sepolia-rpc.publicnode.com',
+    explorer: import.meta.env.VITE_EXPLORER_URL || 'https://sepolia.etherscan.io',
   },
   GAME_CONFIG: {
     maxBet: '0.05',

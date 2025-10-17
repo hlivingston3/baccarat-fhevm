@@ -13,7 +13,7 @@ For detailed instructions see: [FHEVM Documentation](https://docs.zama.ai/protoc
 * **MetaMask**: Wallet for Sepolia testnet
 * **Sepolia ETH**: Testnet tokens for gas fees
 
-### Installation
+### Local Development
 
 1. **Install dependencies**
    ```bash
@@ -31,6 +31,23 @@ For detailed instructions see: [FHEVM Documentation](https://docs.zama.ai/protoc
 4. **Connect MetaMask**
    - Switch to Sepolia testnet
    - Connect your wallet
+
+### Vercel Deployment
+
+1. **Deploy to Vercel**
+   ```bash
+   npx vercel
+   ```
+
+2. **Set Environment Variables** (in Vercel dashboard):
+   - `VITE_CONTRACT_ADDRESS`: `0xEAECd1A3d9100333557b5CD62c4c825004445b00`
+   - `VITE_CHAIN_ID`: `11155111`
+   - `VITE_RPC_URL`: `https://ethereum-sepolia-rpc.publicnode.com`
+   - `VITE_EXPLORER_URL`: `https://sepolia.etherscan.io`
+
+3. **Deploy from GitHub**:
+   - Connect your GitHub repository to Vercel
+   - Automatic deployments on every push
 
 ## 🎮 How to Play
 
