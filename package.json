@@ -2,6 +2,7 @@
   "name": "baccarat-dapp",
   "private": true,
   "version": "1.0.0",
+  "type": "module",
   "description": "FHEVM Baccarat dApp on Sepolia Testnet",
   "scripts": {
     "dev": "vite",

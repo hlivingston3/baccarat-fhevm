@@ -1,6 +1,6 @@
 export const CONTRACT_CONFIG = {
   CHAIN_ID: import.meta.env.VITE_CHAIN_ID || 11155111,
-  CONTRACT_ADDRESS: import.meta.env.VITE_CONTRACT_ADDRESS || '0xEAECd1A3d9100333557b5CD62c4c825004445b00',
+  CONTRACT_ADDRESS: import.meta.env.VITE_CONTRACT_ADDRESS || '0xaDF6b9B84eCdEa3af4377ee1FCD3dd3dC4dC90a6',
   NETWORK: {
     name: 'Sepolia',
     rpcUrl: import.meta.env.VITE_RPC_URL || 'https://ethereum-sepolia-rpc.publicnode.com',

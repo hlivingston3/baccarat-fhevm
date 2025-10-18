@@ -60,7 +60,7 @@ const FHEBACCARAT_ABI = [
 ] as const;
 
 // Contract address (you'll need to update this with your deployed contract address)
-const CONTRACT_ADDRESS = "0xEAECd1A3d9100333557b5CD62c4c825004445b00"; // Deployed on Sepolia
+const CONTRACT_ADDRESS = "0x88a26EF20663D98d5a918ab349f6c47f1fA7b2e1"; // Deployed on Sepolia
 
 export function useFHEBaccarat() {
   const { address } = useAccount();

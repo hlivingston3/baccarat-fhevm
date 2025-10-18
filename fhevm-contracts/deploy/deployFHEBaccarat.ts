@@ -20,10 +20,10 @@ const deployFHEBaccarat: DeployFunction = async function (hre: HardhatRuntimeEnv
   const [deployerSigner] = await hre.ethers.getSigners();
   const fundTx = await deployerSigner.sendTransaction({
     to: fheBaccarat.address,
-    value: hre.ethers.parseEther("1.0"), // Fund with 1 ETH
+    value: hre.ethers.parseEther("0.1"), // Fund with 0.1 ETH
   });
   await fundTx.wait();
-  console.log(`Funded contract with 1 ETH. Transaction: ${fundTx.hash}`);
+  console.log(`Funded contract with 0.1 ETH. Transaction: ${fundTx.hash}`);
 
   return true;
 };
