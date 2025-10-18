@@ -1015,7 +1015,7 @@ export default function App() {
                                 </div>
                                 <div className="border-l border-slate-600 h-8"></div>
                                 <div>
-                                    <span className="text-xs text-slate-400 block">Total Bet</span>
+                                    <span className="text-xs text-slate-400 block">Current Bet</span>
                                     <span className="text-sm font-bold text-yellow-400">{formatETH(totalBet)}</span>
                                 </div>
                             </div>
